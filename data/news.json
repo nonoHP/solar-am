@@ -1,86 +1,30 @@
 {
-  "updated_at": "2026-11-29 18:49 JST",
+  "updated_at": "2026-11-30 09:15 JST",
   "total_count": 120,
   "items": [
     {
-      "title": "遠隔監視システム、サイバー攻撃の標的に",
-      "summary": "",
-      "link": "https://www.pveye.jp/eye_sight/view/6982/",
-      "date": "2026-11-29",
-      "source": "PVeye",
+      "title": "太陽光で発電する「ガラス手すり」　マンション向けに",
+      "summary": "カネカ、大成建設、長谷工コーポレーションの3社は2026年11月26日、ガラス手摺と太陽電池モジュールを一体化し、マンション向けに最適化した「発電型バルコニー手摺（てすり）」を開発したと発表した。",
+      "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/30/news038.html",
+      "date": "2026-11-30",
+      "source": "スマートジャパン",
+      "category": "om_tech"
+    },
+    {
+      "title": "高圧受電設備にペロブスカイト太陽電池　日東工業が自社工場で実証",
+      "summary": "日東工業は2026年11月25日から、同社の瀬戸工場（愛知県瀬戸市）においてペロブスカイト太陽電池の導入実証を開始したと発表した。",
+      "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/30/news037.html",
+      "date": "2026-11-30",
+      "source": "スマートジャパン",
       "category": "industry"
     },
     {
-      "title": "廃棄パネル中間処理、50t以上に計画提出義務へ",
-      "summary": "",
-      "link": "https://www.pveye.jp/eye_sight/view/6985/",
-      "date": "2026-11-29",
-      "source": "PVeye",
-      "category": "industry"
-    },
-    {
-      "title": "東京センチュリー、系統用蓄電所のアグリゲーション開始へ",
-      "summary": "外部案件の受託も視野",
-      "link": "https://www.pveye.jp/inside_news/view/6994/",
-      "date": "2026-11-29",
-      "source": "PVeye",
-      "category": "industry"
-    },
-    {
-      "title": "まち未来製作所 〝FIP転＋蓄電池併設〟の運用代行開始",
-      "summary": "",
-      "link": "https://www.pveye.jp/inside_news/view/6995/",
-      "date": "2026-11-29",
-      "source": "PVeye",
+      "title": "FIT制度 日本では2012年開始｜賦課金3.98円と家計負担の目安 – SDGs特化メディア-持続可能な未来のために",
+      "summary": "FIT制度 日本では2012年開始｜賦課金3.98円と家計負担の目安 – SDGs特化メディア-持続可能な未来のために&nbsp;&nbsp;MIRASUS（ミラサス）",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xbFVfYjIzcGFERkQ2MEx1NHJGZUpMX3BaRGNYdXJTc3pycHNidko5UGJ0Um9NNWNROUJ2NjZ6eVI1QXhmbnpqbzYtNWI?oc=5",
+      "date": "2026-11-30",
+      "source": "MIRASUS（ミラサス）",
       "category": "policy"
-    },
-    {
-      "title": "NTTドコモ、再エネ制御と基地局の負荷移動で再エネ率向上へ",
-      "summary": "",
-      "link": "https://www.pveye.jp/inside_news/view/6998/",
-      "date": "2026-11-29",
-      "source": "PVeye",
-      "category": "industry"
-    },
-    {
-      "title": "ジェン・アール　施工店向け工程管理アプリ提供開始",
-      "summary": "",
-      "link": "https://www.pveye.jp/inside_news/view/7000/",
-      "date": "2026-11-29",
-      "source": "PVeye",
-      "category": "industry"
-    },
-    {
-      "title": "パナソニックHD、ペロブスカイト太陽電池29年4月量産開始へ",
-      "summary": "",
-      "link": "https://www.pveye.jp/inside_news/view/7001/",
-      "date": "2026-11-29",
-      "source": "PVeye",
-      "category": "industry"
-    },
-    {
-      "title": "エナックス　リチウムイオン蓄電池の安全性評価開始",
-      "summary": "",
-      "link": "https://www.pveye.jp/inside_news/view/7002/",
-      "date": "2026-11-29",
-      "source": "PVeye",
-      "category": "industry"
-    },
-    {
-      "title": "グリーングロース　初のエクイティ調達",
-      "summary": "独立系VCなどが参加",
-      "link": "https://www.pveye.jp/inside_news/view/7003/",
-      "date": "2026-11-29",
-      "source": "PVeye",
-      "category": "industry"
-    },
-    {
-      "title": "安藤ハザマ　豪雪地域で3.2MW太陽光発電所稼働",
-      "summary": "",
-      "link": "https://www.pveye.jp/inside_news/view/7004/",
-      "date": "2026-11-29",
-      "source": "PVeye",
-      "category": "industry"
     },
     {
       "title": "太陽光発電設備を定期点検 安定稼働を支え、地域の脱炭素化を推進",
@@ -171,12 +115,12 @@
       "category": "policy"
     },
     {
-      "title": "太陽光発電の廃止後の森林回復、兵庫県が事業者向けガイドライン - ニュース - メガソーラービジネス plus",
-      "summary": "太陽光発電の廃止後の森林回復、兵庫県が事業者向けガイドライン - ニュース - メガソーラービジネス plus&nbsp;&nbsp;日経BP",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pVHRvRVNQQ0llS2hkODVrVVhUczRUX2lJOGY5c2VXNzJNcnZFN1phd2thV2dja2NrSmEyV3kxc1Y0Q0RTM21aakN5ZHZEVmlHYnBSbFBYbnUtS2xpcFVqYTFsTF9XVTZDZ1NNVEZKUnRUZk0z?oc=5",
+      "title": "小豆島の既設太陽光、2MW蓄電池併設で複合市場運用 補助金なしFIP移行",
+      "summary": "小豆島の既設太陽光、2MW蓄電池併設で複合市場運用 補助金なしFIP移行&nbsp;&nbsp;環境ビジネスオンライン",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zWG9sZW1kQVJjRkR0b2NzMWEtbVZ1QTduaWN6Njgta2IzaHFLQkYwSVVUQ2IteU5MTmhKdkdIUko0MWtRMTRlWm5aTmNQZ2N1eGxnNnN3cjJoZ0l0S3F2N3hBVEZ0NDJ4N2RTSGpGN3drRXh0ak9vczlJMjc?oc=5",
       "date": "2026-11-27",
-      "source": "日経BP",
-      "category": "policy"
+      "source": "環境ビジネスオンライン",
+      "category": "market"
     },
     {
       "title": "太陽光発電所の被災・故障・盗難時 復旧から届出までの「駆け込み寺」サイト",
@@ -187,11 +131,11 @@
       "category": "om_tech"
     },
     {
-      "title": "原因は朝露、経験と体力と気力が問われる「コネクター漏電の特定」 - トラブル - メガソーラービジネス plus",
-      "summary": "原因は朝露、経験と体力と気力が問われる「コネクター漏電の特定」 - トラブル - メガソーラービジネス plus&nbsp;&nbsp;日経BP",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iUDk0NnMyczBScWkzaWFjWDBxelVfMFdyS21jdFU3a2lCWHFmSk00c04zc0JNUDdnNzBqNzg1d3VRSzBYMXVkenBVdE1HcUdlZXlyYWZrMGZfZUtwYjVBU3NSNktrTjlXMmk5WFNSTXNyWmRGNDRKSw?oc=5",
+      "title": "太陽光だけで最長30時間飛行、翼幅8メートル…中国が開発した大型ドローンが初飛行に成功",
+      "summary": "太陽光だけで最長30時間飛行、翼幅8メートル…中国が開発した大型ドローンが初飛行に成功&nbsp;&nbsp;ニューズウィーク日本版",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZSGpSV1BlSlRVSTdRZnVjN192Si1tbWhaRUozak1DUFNQQkZTLXlFblFrc1pHc0wtcElKMmpZbFRwXzd6T1VoNUY5eEQwdHhGbG9BUmtWbHRJYm5PNGtn?oc=5",
       "date": "2026-11-27",
-      "source": "日経BP",
+      "source": "ニューズウィーク日本版",
       "category": "om_tech"
     },
     {
@@ -200,6 +144,14 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qVWRTcWpNTlVPaktoS1VmN2htQ3YxN2ZzQU9HTDRaRHBNejlHVmYwRERrUnFDVGhBUzVPTDRWdmhfOEtPc1M1Z3FQRU0xVlk2WHBtOEZjWG9VQzNDVWRXMWZWM2lYLXFnS0dydXhoOVFvV0pwaTc3LXByRVd6Nmc?oc=5",
       "date": "2026-11-27",
       "source": "Yahoo!ニュース",
+      "category": "om_tech"
+    },
+    {
+      "title": "「貨物ドローンで太陽光発電設備を」…ベントレー、クルー工場の操業におけるカーボンニュートラルを検証",
+      "summary": "「貨物ドローンで太陽光発電設備を」…ベントレー、クルー工場の操業におけるカーボンニュートラルを検証&nbsp;&nbsp;매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSZmZGMzNlcEtSbEVkelhUMm5pd3YwZ2RzeklpNXEzZ0R4Y3R6S1ZRU3dSSER4aElQaWxtVElnazFUdEVxeGw2Z00zR1lpZC15MXl3?oc=5",
+      "date": "2026-11-27",
+      "source": "매일경제",
       "category": "om_tech"
     },
     {
@@ -249,22 +201,6 @@
       "date": "2026-11-26",
       "source": "山陽新聞",
       "category": "policy"
-    },
-    {
-      "title": "解説・太陽光パネルリサイクル法、詳細設計が進展 - 特集 - メガソーラービジネス plus",
-      "summary": "解説・太陽光パネルリサイクル法、詳細設計が進展 - 特集 - メガソーラービジネス plus&nbsp;&nbsp;日経BP",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15UlE4Tzk1azNRVzV2a3YtREJUSjMwaHdNX1FrUEtnRlJpZHFweUZ6UEpVY1VQT3RTWnVXVkw5ZlNOc0lILVRiekRQUnZvMlFDcXhvdV9pMDVrMFFTOWRnVnhmX1AxSENsM04wYXVEVUxEeFRvOTRsNw?oc=5",
-      "date": "2026-11-26",
-      "source": "日経BP",
-      "category": "policy"
-    },
-    {
-      "title": "竹中工務店ら、自社太陽光活用のオフサイトPPA開始 - ニュース - メガソーラービジネス plus",
-      "summary": "竹中工務店ら、自社太陽光活用のオフサイトPPA開始 - ニュース - メガソーラービジネス plus&nbsp;&nbsp;日経BP",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BOFZraGhWdm5jWFptc3M2QmhhZmlFSmFROVJpNURqY2V5SFlwRVZTX043THc5LXJuR1FPVGdSc2thNVVDb3JueEc5ak1XVEtXRVRrd0c2cVYydUVCUHNYQm0wWURzTGQ3UFlhRTQ0ZlFpLTZk?oc=5",
-      "date": "2026-11-26",
-      "source": "日経BP",
-      "category": "market"
     },
     {
       "title": "長期化するデータセンターや系統用蓄電池の系統接続、解消策に受電制限などを導入へ",
@@ -323,12 +259,28 @@
       "category": "policy"
     },
     {
+      "title": "小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入",
+      "summary": "小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BV3hOd3h1TFR5VHB5eHZrNmdYTHppb3ptcUhPOXhFeE8zYU1QVF9ianc2ZFoxSjVCS2RETmxKOWotdnduUXFyNVdxYTNsVC0zWkllbG4tNllyYkZETjR6cjZXS1Atdlo1NEE?oc=5",
+      "date": "2026-11-25",
+      "source": "PR TIMES",
+      "category": "market"
+    },
+    {
       "title": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開",
       "summary": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開&nbsp;&nbsp;PR TIMES",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sZGpSWEd3b0xwZWhGTHdGZlVxMWNTcXhMalkzOFIxWENlVU1SQ0tCUDByVVhVbUI3bENJanlsek5Fd1Q3S3RRU0Z2UHJ5Z1Z6LU9UdkFLRElWdFdwWjVqZmRxblRudXNQS2c?oc=5",
       "date": "2026-11-25",
       "source": "PR TIMES",
       "category": "om_tech"
+    },
+    {
+      "title": "中古太陽光発電所の買取契約90件を分析、地上権・賃借権は27.8％【2026年4〜9月台帳分】",
+      "summary": "中古太陽光発電所の買取契約90件を分析、地上権・賃借権は27.8％【2026年4〜9月台帳分】&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wckhnRXN5UTZ4MExTYUkxUFd0N2JjeFhTVnpLa1lCWnExYUVtUUM3OUVtb1YyNG9uRVd5cm9xNFJha0Q4ajZQNHFPV2w0RzRhMHFTb2ZuN29vQS1RbjV1d19zdXhtNXE2cWc?oc=5",
+      "date": "2026-11-25",
+      "source": "PR TIMES",
+      "category": "finance"
     },
     {
       "title": "那覇空港旅客ターミナルビルでペロブスカイト太陽電池の実装を検証（ニュース）",
@@ -411,14 +363,6 @@
       "category": "policy"
     },
     {
-      "title": "12月千葉県議会開会 499億円補正予算案審議 宿泊税・メガソーラー条例案も（チバテレ）",
-      "summary": "12月千葉県議会開会 499億円補正予算案審議 宿泊税・メガソーラー条例案も（チバテレ）&nbsp;&nbsp;Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84T2FGRmZTZjZ5ZUFEbHNjOV9kTnNOdVhVWF9qRTg4aHhpOGt6S0tCSzdKTTVBeHJIWVNDZEpxZlVsd2U3dndHaHkzb19hX0txZzdDYS01dHFNWnhQa3BhMzFqLXlxY29CTFhCdG9DQk1mNVh4OFZBN1RjbHlpQWM?oc=5",
-      "date": "2026-11-20",
-      "source": "Yahoo!ニュース",
-      "category": "policy"
-    },
-    {
       "title": "風車タワーにカルコパイライト太陽電池、鹿児島県で実証",
       "summary": "古河産業、四電エンジニアリング、頴娃風力発電3社は、フィルム型カルコパイライト太陽電池を風車タワーの側面に設置するための共同実証実験を2026年11月10日から開始した。",
       "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/19/news038.html",
@@ -467,6 +411,22 @@
       "category": "market"
     },
     {
+      "title": "クリーンエナジーコネクトのNon-FIT太陽光発電所が3,000箇所を突破",
+      "summary": "クリーンエナジーコネクトのNon-FIT太陽光発電所が3,000箇所を突破&nbsp;&nbsp;47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QMUthUjVQSHBVZzNIclBiRUhSNTZpckQyRy1MbEhYa19BU0M0MWxwRkRCMUZvbmpFOWVtQ1gydDJJZlNRM243VlNtUQ?oc=5",
+      "date": "2026-11-19",
+      "source": "47NEWS",
+      "category": "policy"
+    },
+    {
+      "title": "消費生活センターからのお知らせ",
+      "summary": "消費生活センターからのお知らせ&nbsp;&nbsp;壬生町",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xdzc4Ry1NMm1nWXA5U21JVEQyZ0EyeHp4QVFtTVVoSkdNa0Z2Y0p1SWJMeFlJaFhhdFhyRHhDZy12eDBLSUJQTV9PUG9ydEdnU0pSVXVNNGRMeVRfMEc2bEdB?oc=5",
+      "date": "2026-11-19",
+      "source": "壬生町",
+      "category": "om_tech"
+    },
+    {
       "title": "省エネ・非化石転換法ベンチマーク制度、電力供給業の目標値を見直しへ",
       "summary": "省エネルギー小委員会 工場等判断基準ワーキンググループで、省エネ・非化石転換法における電力供給業（いわゆる発電事業者など）のベンチマーク目標の見直しと、新たな目標案が公開された。",
       "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/18/news034.html",
@@ -513,6 +473,30 @@
       "date": "2026-11-18",
       "source": "Yahoo!ニュース",
       "category": "policy"
+    },
+    {
+      "title": "2016年に設置した太陽光パネルの「10年間の固定買取」が終了します。これまで年間「約9万円」あった売電収入は、今後どれくらい減るのでしょうか？（ファイナンシャルフィールド）",
+      "summary": "2016年に設置した太陽光パネルの「10年間の固定買取」が終了します。これまで年間「約9万円」あった売電収入は、今後どれくらい減るのでしょうか？（ファイナンシャルフィールド）&nbsp;&nbsp;Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oT1Bsd3Ixc0FCNlE0bHJfZGFMUkZXX3F4U0tfc2NUVFl6X2VaYWpuNTdUTGFHRzBIQnJvRHdZV2JYcGViQW05T3l0R0xBVktpVE1ZdGpTWVkxTzV3czRFWWtOSTlGS0pKY0oyQURqMkdITmNrVFBzZ2gxWUFEVlk?oc=5",
+      "date": "2026-11-18",
+      "source": "Yahoo!ニュース",
+      "category": "market"
+    },
+    {
+      "title": "旭テクノロジー、石油資源開発向け太陽光発電所 2案件（合計約3.09MW）を受注",
+      "summary": "旭テクノロジー、石油資源開発向け太陽光発電所 2案件（合計約3.09MW）を受注&nbsp;&nbsp;共同通信PRワイヤー",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hdnNqT0JJZnNjRnBHRWtWYi10T2NQQk4wNGxDdi12MEtONlA2MmN4cUhQZXNHdGZ4Zk9mQlF0ZXVjQ2V1OGJEVnczQjRXUTI2Q1lZcUZuN2UwY0U?oc=5",
+      "date": "2026-11-18",
+      "source": "共同通信PRワイヤー",
+      "category": "om_tech"
+    },
+    {
+      "title": "グッド・エナジー、兵庫県・長崎県の中古太陽光発電所の買取契約を締結",
+      "summary": "グッド・エナジー、兵庫県・長崎県の中古太陽光発電所の買取契約を締結&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQRHVhWnFUYmdKSnpRSWRZSlg2dG1yRFlXejJtSVo4OW9SMEJwYTlETEJ0dVRINEdEQUV0RTA4MGFhNVMwb3NSVmxjZkY5aEVCM013VHFoUjhnMWRWY195TUloUEZBaGxKQUE?oc=5",
+      "date": "2026-11-18",
+      "source": "PR TIMES",
+      "category": "finance"
     },
     {
       "title": "電気事業法ってなに？",
@@ -587,14 +571,6 @@
       "category": "market"
     },
     {
-      "title": "安心ひとくちメモ 第８号 その点検、本当に必要ですか？太陽光発電の点検商法に注意",
-      "summary": "安心ひとくちメモ 第８号 その点検、本当に必要ですか？太陽光発電の点検商法に注意&nbsp;&nbsp;大子町ホームページ",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DdzNqNURDRmQweGVkVFZNYkptTTNuckhDdndoNzl1WkNyRW05WUFYdGU3QllkckJUdm9JRlJnRVB2QkZGVlpDV1NSb1l2dGtyRk5QMV9JcFNrdUJpLXR6Q0FNWDdGTUNx?oc=5",
-      "date": "2026-11-17",
-      "source": "大子町ホームページ",
-      "category": "om_tech"
-    },
-    {
       "title": "中国メーカーがJC-STAR対応に苦戦する理由──太陽光・蓄電池事業者がとるべき対応は",
       "summary": "2027年4月以降、太陽光発電・蓄電池の系統連系の必須要件となるJC-STAR制度について解説する本連載。後編となる今回は、公開されている★1適合ラベル取得製品リストを分析し、中国メーカーの★1取得状況とその背景、そして太陽光・蓄電池事業者が今やるべき対応のポイントについて解説する。",
       "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/16/news007.html",
@@ -627,12 +603,44 @@
       "category": "om_tech"
     },
     {
+      "title": "太陽光発電所への蓄電池併設プロジェクトを初完工",
+      "summary": "太陽光発電所への蓄電池併設プロジェクトを初完工&nbsp;&nbsp;東芝",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKbVc2UXJsTUg5SHZkS0E5WjZsMjJGT3VxNlV3andTdzZ3ckZXeUN3SWh4dTdVdEVZdVRSM0w4bGVmVzEtYlZqRU5vckF2cXQxQTdJNmpNeXRIaDIwRkdaMk5NcmhmQjVLMC0zTlJRbENWNjI1OHl4VEl4Yw?oc=5",
+      "date": "2026-11-16",
+      "source": "東芝",
+      "category": "finance"
+    },
+    {
+      "title": "大分県大分市の太陽光発電所における国内最大級の再エネ併設型蓄電池の商業運転開始について",
+      "summary": "大分県大分市の太陽光発電所における国内最大級の再エネ併設型蓄電池の商業運転開始について&nbsp;&nbsp;大阪ガス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3M0R2SlVjZlY2a19oVmtiMFNnb3RIMU9aUFlzZmQxdkhFQ0c4aW44aXhTZlRJd0pXY3AxTjRLamFHb1hCWDRyUlNnUnlJZ1Q2MVc1OEhtbkVCeC1mbjlkamNrbDFIRkF6N3hXQzJzRVVoOEJT?oc=5",
+      "date": "2026-11-16",
+      "source": "大阪ガス",
+      "category": "finance"
+    },
+    {
       "title": "【参加申し込み受付中！】2026年12月14日(月)「第40回PVビジネスセミナー」",
       "summary": "FIT終了から、災害対策、そしてGX2040ビジョン。さまざまな角度でより注目を集める太陽光発電。激変する市場環境下でビジネスを加速させるの最新戦略を、業界のトップランナー企業と専門家が徹底解説する。 The post 【参加申し込み受付中！】2026年12月14日(月)「第40回PVビジネスセミナー」 first a",
       "link": "https://solarjournal.jp/event/67470/",
       "date": "2026-11-14",
       "source": "SOLAR JOURNAL",
       "category": "market"
+    },
+    {
+      "title": "銅線ケーブル窃盗、山県市の被害女性「まさか自分が」 岐阜県内で急増、狙われる太陽光発電施設",
+      "summary": "銅線ケーブル窃盗、山県市の被害女性「まさか自分が」 岐阜県内で急増、狙われる太陽光発電施設&nbsp;&nbsp;中日新聞Web",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93U1FYbXJhTThNNjdIWG5lSUVJOTJOdlg3WnkyUUdXR0R4SEpTdEN3REt4dmxGU1R4Mkh4cGZERFVIazNVSWtGYnlXSDZnZXpqOXQ4OA?oc=5",
+      "date": "2026-11-14",
+      "source": "中日新聞Web",
+      "category": "om_tech"
+    },
+    {
+      "title": "銅線盗難、岐阜県内で相次ぐ 太陽光発電施設が標的に…１８０メートルの被害も",
+      "summary": "銅線盗難、岐阜県内で相次ぐ 太陽光発電施設が標的に…１８０メートルの被害も&nbsp;&nbsp;岐阜新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eW1nREs1Sm9kbWc1NmItbjFBR3R3TVVJcHBCQ2Z0RUNyeF9ZUWtBcjluSlJ5b2ZFZlFGU1JZckhrQ3g3OEVmNnRJZGJrQVFjZXY5TzBR?oc=5",
+      "date": "2026-11-14",
+      "source": "岐阜新聞デジタル",
+      "category": "om_tech"
     },
     {
       "title": "中国電力の水力発電システム、「AI」で業務を改善（ニュース）",
@@ -665,6 +673,14 @@
       "date": "2026-11-13",
       "source": "SOLAR JOURNAL",
       "category": "industry"
+    },
+    {
+      "title": "太陽光発電所向け「パワコン遠隔制御システム」を提供開始【旧型パワコンの出力制御を遠隔化し、現地での停止・再開作業の負担を軽減】",
+      "summary": "太陽光発電所向け「パワコン遠隔制御システム」を提供開始【旧型パワコンの出力制御を遠隔化し、現地での停止・再開作業の負担を軽減】&nbsp;&nbsp;ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oelRobS1lVFlROTlGa3A4eDNxaFhVRjdHMTJhYlR4TnFVbERpT2NjRzN0Yllwc2dWUGtSZjVOUEY1S3gzSkpiS01LR0JZakgwdmdPS1N0TWVCcEUwVmRSZEV2U2d6TFV5bG56aEFZenhMbldvRWp2SFR2TQ?oc=5",
+      "date": "2026-11-13",
+      "source": "ニコニコニュース",
+      "category": "om_tech"
     },
     {
       "title": "物価上昇の事業影響は？ バイオマス・小水力・地熱の最新コスト動向",
@@ -747,6 +763,14 @@
       "category": "policy"
     },
     {
+      "title": "中国初の商用レベル中小型完全太陽光発電ドローン、初飛行に成功",
+      "summary": "中国初の商用レベル中小型完全太陽光発電ドローン、初飛行に成功&nbsp;&nbsp;人民網日本語版",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mbDlSOWduZXJTcTRtaXlEM2swb08zV1VXTUhTU3NlaFpxZF9OUnp0Z3dSRklucTVDM2lvUndvSTBUV2t6YndoWkg5ZzRpMWNyN2Q1U0pVZUZjNXhuT29xbmtxQ2RkOWs?oc=5",
+      "date": "2026-11-12",
+      "source": "人民網日本語版",
+      "category": "om_tech"
+    },
+    {
       "title": "要件化まで半年を切ったJC-STAR制度──太陽光・蓄電池事業者が再確認したい制度のポイント",
       "summary": "2027年4月以降、太陽光発電・蓄電池の系統連系にはJC-STAR制度への対応が必須となる。制度運用開始まで半年を切った。対応製品が増えていく一方で、海外メーカーをめぐる審査の在り方も論点に浮上している。制度の概要と現状を改めて整理し、とりわけ影響の大きい系統用蓄電所の事業者がいまとるべき対応を前後編にわたって紹介する",
       "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/11/news009.html",
@@ -827,6 +851,14 @@
       "category": "policy"
     },
     {
+      "title": "中国航天科技集団第十一研究院の「軽騎兵」が初飛行成功、中国製商用級純太陽光無人機が30時間の航続を実現",
+      "summary": "中国航天科技集団第十一研究院の「軽騎兵」が初飛行成功、中国製商用級純太陽光無人機が30時間の航続を実現&nbsp;&nbsp;BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NeElnWThMVnRQczJ0aHlKQkQzZW9hSVd6bzRNMVc3LTdmOERscFhBTE9Jbk1BN2xsVGwyWVpvWlJVRTVmMk1WSFVQY1Ywa3RZR3RDcXhuY3hsWVZhQnZQN2dHamd1cGJuZ29IbXNvckd5RTY2?oc=5",
+      "date": "2026-11-11",
+      "source": "BigGo ファイナンス",
+      "category": "om_tech"
+    },
+    {
       "title": "燃料価格高騰による調整力費用の急増、BGによる不足インバランスの増加も要因に",
       "summary": "燃料費高騰などを受けて、電力会社による調整力調達費用の増加が続いている。電力・ガス取引監視等委員会の「制度設計・監視専門会合」では、足元の需給調整市場の動向と、調整力費用の詳細な増加要因について分析が行われた。",
       "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/10/news028.html",
@@ -875,6 +907,14 @@
       "category": "policy"
     },
     {
+      "title": "GoodWe「太陽光発電所向けパワコン技術説明会」第二弾を開催",
+      "summary": "GoodWe「太陽光発電所向けパワコン技術説明会」第二弾を開催&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wSkZyQ3VGeUk3N3NoSjNTY19vc3Ixa2hLbkYyWTV2Z3ZVdHZGOVdYcGN6Z29vOFBqX1JsTmVtMm5XVUdOWjNIZTRHZjdLTDN0aVNaMmpMdk5NeW5Vd05TaGtqcENCOUxic2c?oc=5",
+      "date": "2026-11-10",
+      "source": "PR TIMES",
+      "category": "om_tech"
+    },
+    {
       "title": "ペロブスカイト太陽電池の国内市場、2040年度に2.9倍の982億円へ",
       "summary": "富士経済は2026年10月30日、ペロブスカイト太陽電池の国内市場に関する調査結果を発表した。",
       "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/09/news031.html",
@@ -915,52 +955,12 @@
       "category": "market"
     },
     {
-      "title": "排出量取引制度、上限価格への張り付き予防に「過度なバンキング」を制限へ",
-      "summary": "2026年4月からスタートした排出量取引制度（GX-ETS）の第2フェーズ。2027年秋頃に予定する「排出枠取引市場」の開設に向けて、経済産業省の「排出量取引制度小委員会」第9・10回会合では、上限価格に係る「みなし保有措置」、下限価格に係る「リバースオークション」、過度な「バンキング（繰越し）」を予防するための措置な",
-      "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/06/news034.html",
-      "date": "2026-11-06",
-      "source": "スマートジャパン",
-      "category": "market"
-    },
-    {
-      "title": "東京ガスが軽量パネルを壁面に「接着」、実例を公開（ニュース）",
-      "summary": "東京ガスは11月5日、太陽光や蓄電池、データセンター運営など法人・家庭向けサービス事業の現状と今後についての説明と、それらに関連する製品を展示した「IGNITURE PARK（イグニチャーパーク）」を公開した。同社では、これら事業分野で2026年度に155億円のセグメント利益を見込んでおり、2028年度には同利益280",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06183/?ST=msb",
-      "date": "2026-11-06",
-      "source": "日経BP メガソーラービジネス",
-      "category": "industry"
-    },
-    {
-      "title": "「中古太陽光」の売買、査定依頼が前年比4割増に（ニュース）",
-      "summary": "太陽光発電所のセカンダリー市場が活発になっている。投資用太陽光発電所の売買サイト・一括査定サービス「メガ発」を運営するエナジーリンクス（東京都目黒区）が10月28日に発表した「2026年1〜9月 中古太陽光発電所 売却査定動向」によると、2026年1〜9月の査定依頼は合計806件となり、前年同期（584件）比38％増を",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06182/?ST=msb",
-      "date": "2026-11-06",
-      "source": "日経BP メガソーラービジネス",
+      "title": "太陽光発電投資から、次の資産運用へ。新たな投資先や資産分散を検討する方に、多彩な投資商品を横断比較できる投資商品比較サイト『タイナビVISTA』、掲載商品を15件から33件に拡充し本格始動",
+      "summary": "太陽光発電投資から、次の資産運用へ。新たな投資先や資産分散を検討する方に、多彩な投資商品を横断比較できる投資商品比較サイト『タイナビVISTA』、掲載商品を15件から33件に拡充し本格始動&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJMW5oZ2lMVnJYNUQxdThhNzVBODE2LVdjUmozWGVUckVlMEpCNzVBT293YWdlRDhCajJoTjk5cWVJRFZNd0NUampRNURRVFVVaVVXNlF2c1J5YWR2NHQtdFYta2hmWi02eEE?oc=5",
+      "date": "2026-11-09",
+      "source": "PR TIMES",
       "category": "finance"
-    },
-    {
-      "title": "バイオマス発電の「RE100」適合、レノバの4サイトで検証完了（ニュース）",
-      "summary": "NTTアノードエナジー（東京都港区）とレノバは、国際イニシアティブ「RE100」の技術要件への適合性を確保するために、バイオマス発電の持続可能性を評価・検証するスキームを構築した。11月4日、レノバが参画する4発電所に同スキームを適用し、第三者機関による検証を完了したと発表した。　RE100の技術要件（第3セクション：",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06181/?ST=msb",
-      "date": "2026-11-06",
-      "source": "日経BP メガソーラービジネス",
-      "category": "industry"
-    },
-    {
-      "title": "家庭用蓄電池の系統放電を最大70円/kWhで買い取り　東京ガスが新サービス",
-      "summary": "東京ガスは2026年11月4日、家庭用蓄電池を活用した機器制御型デマンドレスポンスサービス「蓄電池ネットワークサービス」を拡充し、蓄電池から電力系統へ放電した電力を最大70円/kWhで買い取るサービスを開始すると発表した。",
-      "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/05/news033.html",
-      "date": "2026-11-05",
-      "source": "スマートジャパン",
-      "category": "industry"
-    },
-    {
-      "title": "関電と四電が「原子力PPA」、安定した脱炭素電力を供給（ニュース）",
-      "summary": "関西電力は、既設の原子力・水力発電所を対象にしたオフサイト型PPA（電力購入契約）による電力販売を開始する。10月30日、2027年度中の供給を予定する案件を対象に、小売電気事業者向け受け付けを開始した。　同PPAは、同社が運営する既設の原子力・水力発電所の電力と環境価値を一体的に供給するもの。太陽光・風力発電と比べて",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06180/?ST=msb",
-      "date": "2026-11-05",
-      "source": "日経BP メガソーラービジネス",
-      "category": "market"
     }
   ]
 }
