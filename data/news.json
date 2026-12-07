@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-07 13:25 JST",
+  "updated_at": "2026-12-07 21:39 JST",
   "total_count": 120,
   "items": [
+    {
+      "title": "コスモ、大量生産した国産SAFをIHI瑞穂工場に納入（ニュース）",
+      "summary": "コスモエネルギーホールディングスのグループ会社であるコスモ石油マーケティング（東京都中央区）は、東京都瑞穂町にあるIHIの瑞穂工場に、廃食用油を原料とする国産SAF（持続可能な航空燃料）を納入した。納入されたSAFは、民間航空機用エンジンの整備後出荷前試験に利用されている。12月3日に発表した。　今回納入したSAFは、",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06269/?ST=msb",
+      "date": "2026-12-07",
+      "source": "日経BP メガソーラービジネス",
+      "category": "industry"
+    },
+    {
+      "title": "九電グループ、英洋上風力で1.2GW・200km超の海底直流送電（ニュース）",
+      "summary": "九州電力グループのキューデン・インターナショナルと九州電力送配電は、英国の「Dogger Bank A洋上風力発電所」における海底送電事業について、事業会社の「DBA OFTO Project Limited」を通じて資産譲渡契約および融資契約を締結した。12月3日に発表した。　同事業は、英国ヨークシャーの沖合約130",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06268/?ST=msb",
+      "date": "2026-12-07",
+      "source": "日経BP メガソーラービジネス",
+      "category": "finance"
+    },
+    {
+      "title": "リミックスポイントと日本蓄電池、6カ所目の共同蓄電所（ニュース）",
+      "summary": "リミックスポイントと日本蓄電池（東京都千代田区）は12月3日、共同開発した岐阜県揖斐川町の蓄電所「NC揖斐川町谷汲名札蓄電所」が、12月1日に受電を開始したと発表した。共同プロジェクトで開発する7カ所のうち、6カ所目の蓄電所となる。　同蓄電所の定格出力は19.88MW、容量は81.46MWh。中国CATL製の蓄電池とT",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06267/?ST=msb",
+      "date": "2026-12-07",
+      "source": "日経BP メガソーラービジネス",
+      "category": "industry"
+    },
     {
       "title": "中部電力とTEA ENERGY、茶畑活用の営農型太陽光を共同開発（ニュース）",
       "summary": "中部電力とTEA ENERGY（浜松市）は11月27日、静岡県で茶畑を活用した営農型太陽光発電事業（ソーラーシェアリング）を共同開発することで合意したと発表した。両社は、TEA ENERGYが設立した発電事業会社のCR-TEA合同会社（東京都千代田区）に係る出資者間契約を締結し、同日出資を実施した。　同事業の1地点目と",
@@ -27,12 +51,36 @@
       "category": "market"
     },
     {
+      "title": "メガソーラーの盛土から数トンの廃棄物 排水設備の破損や「締固め不足」も発覚…杜撰な工事で再び土砂災害のおそれ",
+      "summary": "メガソーラーの盛土から数トンの廃棄物 排水設備の破損や「締固め不足」も発覚…杜撰な工事で再び土砂災害のおそれ&nbsp;&nbsp;Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZW90eUo4VTNhbUpxZUtQWDdnWThZQy1xdWpVMEo5dFV4dklSOUlJUDZoeHhKb1ZIX2RsLW1qeklPcWt4bUdLRjhHUUtEaV9lLW90TEJiWnVMTXl2bGdhYkkwOUNQeUJXRl9HRGZPb1BzcUR6Q3oxekdIeVN2ZGs?oc=5",
+      "date": "2026-12-07",
+      "source": "Yahoo!ニュース",
+      "category": "om_tech"
+    },
+    {
+      "title": "土砂崩れはなぜ起きたのか 二本松市メガソーラーで発覚した大量の廃棄物と杜撰な工事（福島テレビ）",
+      "summary": "土砂崩れはなぜ起きたのか 二本松市メガソーラーで発覚した大量の廃棄物と杜撰な工事（福島テレビ）&nbsp;&nbsp;Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85eFduTGJMV2FzSDU5X3ZxVE5yTzBDUlBOLVpEbXFWaF9vOWtuNTdTM3NsRFNQMDIzamg3SVZXc1hDLUpvYU9WUTZMRVZQTXd6alFyNDA5cGE1ME45d25SWVhOZU1LMUVYQS1PRFgxbXctMDhLR0hrWENoMlJXZm8?oc=5",
+      "date": "2026-12-07",
+      "source": "Yahoo!ニュース",
+      "category": "om_tech"
+    },
+    {
       "title": "東急建設、大分県の太陽光発電所におけるFIP転および蓄電池併設の手続きを開始",
       "summary": "東急建設、大分県の太陽光発電所におけるFIP転および蓄電池併設の手続きを開始&nbsp;&nbsp;日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50RWJYYUdSOU95Z2NMNmxMQXV5MERLMF9OSkVmQUVUUzZoSGJzMlJZLUNqcjg5ZUs5NTZfMlVJRmhCY1gwbTZDdXpqR3k2eXZyWFZHYUFRV0t0WF9pR0dxSlZrRUdUY180cmd6Nw?oc=5",
       "date": "2026-12-07",
       "source": "日本経済新聞",
       "category": "policy"
+    },
+    {
+      "title": "系統用蓄電池に迫るサイバー対策の新ルール――2027年4月のJC-STAR要件化を読み解くウェビナーを開催",
+      "summary": "系統用蓄電池に迫るサイバー対策の新ルール――2027年4月のJC-STAR要件化を読み解くウェビナーを開催&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vOU1GZmJWZXJkTlNDb1N3WkRFX0hyek9RdFBwRTNJNm1veGZfeEdNc2ZSZlc4WWlrZlNCN2tLS1V2VGpCREpqOEhtV1pnTDlNbi1HMjF5Q0syMmhtWkdzcmdyS1pPdUJCS3c?oc=5",
+      "date": "2026-12-07",
+      "source": "PR TIMES",
+      "category": "market"
     },
     {
       "title": "エネテク、三菱マテリアルの自己託送向け「松木太陽光発電所」（1,829kW）を施工",
@@ -67,19 +115,19 @@
       "category": "policy"
     },
     {
-      "title": "二本松メガソーラー 県、関係２業者に行政指導 敷地盛り土にコンクリ片",
-      "summary": "二本松メガソーラー 県、関係２業者に行政指導 敷地盛り土にコンクリ片&nbsp;&nbsp;47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2WDc2aUpTbGZyZGxWbE96U0dKSUNESkdFbVhJdEk2VFc5dkVDNHVVQXZFR0FFckVEdnh4aWhwMURnR1NSa0V2ZG1UNA?oc=5",
-      "date": "2026-12-05",
-      "source": "47NEWS",
-      "category": "policy"
-    },
-    {
       "title": "二本松のメガソーラー敷地に廃棄物不法投棄 福島県が建設2社に行政指導 (福島民友新聞)",
       "summary": "二本松のメガソーラー敷地に廃棄物不法投棄 福島県が建設2社に行政指導 (福島民友新聞)&nbsp;&nbsp;Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU3RIV0duQ0x0dDFGMTQwVGdvdmFjd3Y1UDJfSHF0blAxUEJoMDZ4VEJaSFV1UWoxbG5ja2ZwbEVUNmd4LVZZa0I3bjBQTUI5S1BJdS0wMUUza1g5MWxnaGkyMVFoYmVjMlQ3ZlhOdW5JM280VndTN2NYNk5WWlJTWFBpaEZFVjV4RXJvN0N3?oc=5",
       "date": "2026-12-05",
       "source": "Yahoo!ニュース",
+      "category": "policy"
+    },
+    {
+      "title": "二本松メガソーラー 県、関係２業者に行政指導 敷地盛り土にコンクリ片",
+      "summary": "二本松メガソーラー 県、関係２業者に行政指導 敷地盛り土にコンクリ片&nbsp;&nbsp;47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2WDc2aUpTbGZyZGxWbE96U0dKSUNESkdFbVhJdEk2VFc5dkVDNHVVQXZFR0FFckVEdnh4aWhwMURnR1NSa0V2ZG1UNA?oc=5",
+      "date": "2026-12-05",
+      "source": "47NEWS",
       "category": "policy"
     },
     {
@@ -97,6 +145,14 @@
       "date": "2026-12-05",
       "source": "選挙ドットコム",
       "category": "policy"
+    },
+    {
+      "title": "系統用蓄電池には誰がどう関わっているのか――開発・EPC・運用・資金の業界構図を読み解くウェビナーを開催",
+      "summary": "系統用蓄電池には誰がどう関わっているのか――開発・EPC・運用・資金の業界構図を読み解くウェビナーを開催&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSG51Wm5HQnRLZWtZVnBzelJtMk5GU3NOSjJFRVcwcFZqWUVfY0ROWGxnbURDYXY4ZDVSNDF6OVQya2VHZThxRmtqYVZrRElLVFcwUjlUa1FBQlRCM0s1RHJHS3NsSnplRWc?oc=5",
+      "date": "2026-12-05",
+      "source": "PR TIMES",
+      "category": "market"
     },
     {
       "title": "27年度から「総合評価落札方式」に移行　政府機関による電力の環境配慮契約の最新状況",
@@ -195,6 +251,14 @@
       "category": "market"
     },
     {
+      "title": "オーロラ・エナジー・リサーチ、ヘキサ・エネルギーサービスによる国内系統用蓄電池2件（計90MW）の経済性分析を支援",
+      "summary": "オーロラ・エナジー・リサーチ、ヘキサ・エネルギーサービスによる国内系統用蓄電池2件（計90MW）の経済性分析を支援&nbsp;&nbsp;ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZdEgzZTBtdFZKSWNjMlVWbkdzcElsdVVyR1JoakQ0bHJkb3FiNklQN24wb0MxZUlTMmQwekxpZ0VqMENnSWVSckVfRmdMZG1VZFRET2h5R1hxVmZMdGFrem5rRUMzdVlw?oc=5",
+      "date": "2026-12-04",
+      "source": "ニコニコニュース",
+      "category": "market"
+    },
+    {
       "title": "ベトナムの屋根置き太陽光発電事業会社への出資に合意しました",
       "summary": "ベトナムの屋根置き太陽光発電事業会社への出資に合意しました&nbsp;&nbsp;PR TIMES",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95bktvMzNldEZMeG9JcGc3MkdMYjJFUDRJbzVQNlVDN0V6MG4xVGFya3JUV1FSVV9yandpRTU5SmNLRjBtTnBXeDFXZ3dPRUpTRGxkdGNsTVRkN21LR2NrUHRiUHVKY251WGc?oc=5",
@@ -259,12 +323,28 @@
       "category": "policy"
     },
     {
+      "title": "釧路湿原、公園区域拡張へ メガソーラー開発規制",
+      "summary": "釧路湿原、公園区域拡張へ メガソーラー開発規制&nbsp;&nbsp;山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6OGJwVWxzZFF2a1lKMk9GdG16U2xEazloMGNzTEZMWENvLTNuektKcHo3b1prc1lhVVlxeFduand3b1MwSEdQSTJhcjl1SnZmMVJWcThEeTN4Q05wd0pOVXlNcWFTTVk?oc=5",
+      "date": "2026-12-03",
+      "source": "山陽新聞",
+      "category": "policy"
+    },
+    {
       "title": "「太陽光10年目の壁」に挑む 東急パワーサプライが卒FIT世帯へ蓄電池とパワコンを０ 円提供",
       "summary": "「太陽光10年目の壁」に挑む 東急パワーサプライが卒FIT世帯へ蓄電池とパワコンを０ 円提供&nbsp;&nbsp;ELEMINIST",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yc2M5NnlscW9BcHVzaXh4TzEyLWFEOF9IMzFrQ3NmZmZUWEVGNHhrVWxZWnl0VE5oeHdVcUhRRlppM3JZQkhiWjVn?oc=5",
       "date": "2026-12-03",
       "source": "ELEMINIST",
       "category": "om_tech"
+    },
+    {
+      "title": "発火リスク低い系統用蓄電池に脚光 新出光が熊本・長洲町で採用 再エネ拡大の切り札に",
+      "summary": "発火リスク低い系統用蓄電池に脚光 新出光が熊本・長洲町で採用 再エネ拡大の切り札に&nbsp;&nbsp;西日本新聞me",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XOXJ2OXNkVzM0SjF2Vl9ndEdObWZtVzB1emcxZTg5U3I3WGJ5Z0FFeHVWT2JLVzN5ZnFEbzhCYnhtWUItc1h4Mi1QTC16TDA2VTNyVU1B?oc=5",
+      "date": "2026-12-03",
+      "source": "西日本新聞me",
+      "category": "market"
     },
     {
       "title": "小売電気事業者の「転売・売り入札」も上限付きで可能に　中長期市場の商品設計に具体案",
@@ -523,11 +603,11 @@
       "category": "industry"
     },
     {
-      "title": "エレビスタ、NTTアノードエナジー、ジャックス、が「太陽光発電所リパワープラットフォームサービス“リパワぷらす”※1」の本格提供を開始",
-      "summary": "エレビスタ、NTTアノードエナジー、ジャックス、が「太陽光発電所リパワープラットフォームサービス“リパワぷらす”※1」の本格提供を開始&nbsp;&nbsp;RBB TODAY",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tUWFpS2pLMmJRam9FZHJtVnotY2E0cDUxMmg4eGhwUGdhdWVyQmJZWXFFVUpEb084QW5uOVJ5NkdUY19DazVOTldyU05Hdkg4NmVyajdhZUp1ZDB2YzdsUlZlRHNVZ0VzblNtZHdnaDJGNUo0aVFzeg?oc=5",
+      "title": "東急建設らと共同出資で系統用蓄電所ファンドを組成、蓄電所2カ所（合計出力4MW）で運用開始",
+      "summary": "東急建設らと共同出資で系統用蓄電所ファンドを組成、蓄電所2カ所（合計出力4MW）で運用開始&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vQXQwMmotUVVpSGNtNFJvYTdhXzBfLUZhOHg2SjNwTW5oRUNDQ0dHcm9RdTI3NzZiRjU0bDBpTVdUTGIwQTk2OWZsWnluY3lnZWZBTU5QNnFmNkM5dnd6WnR6S0R4dkttSGc?oc=5",
       "date": "2026-12-01",
-      "source": "RBB TODAY",
+      "source": "PR TIMES",
       "category": "finance"
     },
     {
@@ -577,6 +657,14 @@
       "date": "2026-11-30",
       "source": "ニコニコニュース",
       "category": "om_tech"
+    },
+    {
+      "title": "エレビスタ、NTTアノードエナジー、ジャックス、が「太陽光発電所リパワープラットフォームサービス“リパワぷらす”※1」の本格提供を開始",
+      "summary": "エレビスタ、NTTアノードエナジー、ジャックス、が「太陽光発電所リパワープラットフォームサービス“リパワぷらす”※1」の本格提供を開始&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKb0R6dW9MOENCajlkdUotRXV5SmZycmlRVWx0dElhSWk5NmxzaDRMMmdWNExpY1Y0bXA1dVBVdkVLcjN0V2pWZ2xsWjJFanZTeTIyTEQ0cnJsenhqT0NyR3JZTnV1OUxQa1E?oc=5",
+      "date": "2026-11-30",
+      "source": "PR TIMES",
+      "category": "finance"
     },
     {
       "title": "太陽光発電設備を定期点検 安定稼働を支え、地域の脱炭素化を推進",
@@ -649,14 +737,6 @@
       "date": "2026-11-27",
       "source": "SOLAR JOURNAL",
       "category": "policy"
-    },
-    {
-      "title": "【JPIセミナー】「コーポレートPPAの主要契約条項と再エネ発電事業のトラブル対応・法的実務」12月16日(水)開催",
-      "summary": "【JPIセミナー】「コーポレートPPAの主要契約条項と再エネ発電事業のトラブル対応・法的実務」12月16日(水)開催&nbsp;&nbsp;PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VOGRndGc0a0FmbGdFZzdwVDh6aHRXZk5wbWwweFJQS1E5R3AzX05YRl9SMjZEWDc0OG1aQ2IzbmJJVFNsNWJvZVctNUFTcHRDYWlHM3c4ZWVsY0psWFNQSHIzUEdxSXlYMXc?oc=5",
-      "date": "2026-11-27",
-      "source": "PR TIMES",
-      "category": "market"
     },
     {
       "title": "太陽光だけで最長30時間飛行、翼幅8メートル…中国が開発した大型ドローンが初飛行に成功 (ニューズウィーク日本版)",
@@ -764,10 +844,10 @@
     },
     {
       "title": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開",
-      "summary": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開&nbsp;&nbsp;産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaTl9qckI5OWpjY29iak4xZDY1bERPVTFfOGdpVWVkanRsdk9SaUJjS00xMm54Tk9OYVRTWGdYemt1cGhqTk5jaWYtZlNZQUhUd052Q3RZX3MydHZoc0ZGakY0NkZXV0xRQnRHSDN1NjZKaUtQWVVCcGI5QQ?oc=5",
+      "summary": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sZGpSWEd3b0xwZWhGTHdGZlVxMWNTcXhMalkzOFIxWENlVU1SQ0tCUDByVVhVbUI3bENJanlsek5Fd1Q3S3RRU0Z2UHJ5Z1Z6LU9UdkFLRElWdFdwWjVqZmRxblRudXNQS2c?oc=5",
       "date": "2026-11-25",
-      "source": "産経ニュース",
+      "source": "PR TIMES",
       "category": "om_tech"
     },
     {
@@ -809,14 +889,6 @@
       "date": "2026-11-24",
       "source": "SOLAR JOURNAL",
       "category": "om_tech"
-    },
-    {
-      "title": "竹中グループ×東京電力エナジーパートナーオフサイトフィジカルコーポレートPPA締結",
-      "summary": "竹中グループ×東京電力エナジーパートナーオフサイトフィジカルコーポレートPPA締結&nbsp;&nbsp;竹中工務店",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSGxmakZtTWhPcXRjZUlBMmlaM2p2c1RDVDVmeEhjZzNsTlR3LVNlTzR4RUFrUlBUcV9mMmprbmVZT2UxNlEwQjRDbVNUTzJXSTQ0LTZ3?oc=5",
-      "date": "2026-11-24",
-      "source": "竹中工務店",
-      "category": "market"
     },
     {
       "title": "建築物のライフサイクルカーボン、オフサイトの再エネ活用による排出削減量を評価",
@@ -889,78 +961,6 @@
       "date": "2026-11-19",
       "source": "日経BP メガソーラービジネス",
       "category": "industry"
-    },
-    {
-      "title": "ADワークス、熊本県益城町の系統用蓄電所が需給調整市場へ参入（ニュース）",
-      "summary": "ADワークスグループは11月17日、子会社のエー・ディー・ワークス（東京都千代田区）が運営する熊本県益城町の系統用蓄電所「ADW熊本益城町蓄電所」が、需給調整市場に参入し取引を開始したと発表した。　同蓄電所の出力は約2MW、容量は約8MWh。8月31日から卸電力市場での運用を開始した。今回の需給調整市場への参入により、",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06223/?ST=msb",
-      "date": "2026-11-19",
-      "source": "日経BP メガソーラービジネス",
-      "category": "market"
-    },
-    {
-      "title": "三井不レジ、屋根上太陽光とソーラーカーポート付き戸建分譲住宅（ニュース）",
-      "summary": "三井不動産レジデンシャル（東京都中央区）は11月12日、東京都杉並区においてソーラーカーポート（駐車場型太陽光発電設備）を導入した戸建分譲プロジェクト「東京都杉並区荻窪一丁目計画（仮称）」を発表した。竣工時期は2027年6月下旬の予定（図1）。　全12区画の住宅屋根に太陽光発電設備を設置するほか、5区画にソーラーカーポ",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06222/?ST=msb",
-      "date": "2026-11-19",
-      "source": "日経BP メガソーラービジネス",
-      "category": "industry"
-    },
-    {
-      "title": "【制度解説】経産省が発表したFIT/FIP支援重点化４項目　太陽光市場の追い風となるか",
-      "summary": "来年度から地上設置型の事業用太陽光が、原則として、FIT/FIP制度の対象外となる。一方で、特定の分野に限っては、重点的に支援する方針が示されている。具体的に何が支援対象となるのか――。経済産業省は2026年9月30日、再生可能エネルギー主力電源化小委員会において、その内容を明らかにした。 The post 【制度解説",
-      "link": "https://solarjournal.jp/policy/68594/",
-      "date": "2026-11-19",
-      "source": "SOLAR JOURNAL",
-      "category": "market"
-    },
-    {
-      "title": "クリーンエナジーコネクトのNon-FIT太陽光発電所が3,000箇所を突破",
-      "summary": "クリーンエナジーコネクトのNon-FIT太陽光発電所が3,000箇所を突破&nbsp;&nbsp;共同通信PRワイヤー",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LdDFBNExDX1lhNVdoVTNMc0dxN2tNZVlyNXg4UENJNWYtYkZ0SWJHOU5VZW9pRW9kSVNhRjNBdS1qeEFHdmxHZC1BbE5WTVhrWE44VHN6elJGRVU?oc=5",
-      "date": "2026-11-19",
-      "source": "共同通信PRワイヤー",
-      "category": "policy"
-    },
-    {
-      "title": "消費生活センターからのお知らせ",
-      "summary": "消費生活センターからのお知らせ&nbsp;&nbsp;壬生町",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xdzc4Ry1NMm1nWXA5U21JVEQyZ0EyeHp4QVFtTVVoSkdNa0Z2Y0p1SWJMeFlJaFhhdFhyRHhDZy12eDBLSUJQTV9PUG9ydEdnU0pSVXVNNGRMeVRfMEc2bEdB?oc=5",
-      "date": "2026-11-19",
-      "source": "壬生町",
-      "category": "om_tech"
-    },
-    {
-      "title": "省エネ・非化石転換法ベンチマーク制度、電力供給業の目標値を見直しへ",
-      "summary": "省エネルギー小委員会 工場等判断基準ワーキンググループで、省エネ・非化石転換法における電力供給業（いわゆる発電事業者など）のベンチマーク目標の見直しと、新たな目標案が公開された。",
-      "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/18/news034.html",
-      "date": "2026-11-18",
-      "source": "スマートジャパン",
-      "category": "industry"
-    },
-    {
-      "title": "関西電力、海外蓄電所事業に初参入、米に過去最大600MWh（ニュース）",
-      "summary": "関西電力は、米国バージニア州で蓄電所事業に参画する。11月16日に発表した。蓄電所を運営する米投資会社アークライト・キャピタル・パートナーズグループの権益49.99％を、関電の米完全子会社ケーピック・ユーエスエーを通じて取得した。契約締結日は11月10日。関電が海外で蓄電所事業に参入するのは初めてで、規模は同社として過",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06220/?ST=msb",
-      "date": "2026-11-18",
-      "source": "日経BP メガソーラービジネス",
-      "category": "industry"
-    },
-    {
-      "title": "大分市の出力39MWのメガソーラーに容量125MWhの大規模蓄電池を併設（ニュース）",
-      "summary": "大阪ガスとソネディックス（Sonnedix Power Holdings Limited）が共同出資する発電所運営会社は、同社が保有・運転する大分市のメガソーラー（大規模太陽光発電所）に大規模蓄電池を併設し、商業運転を開始した。11月16日に発表した。　同発電所の出力は約39MWで、ソネディックスが開発し2020年3月",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06219/?ST=msb",
-      "date": "2026-11-18",
-      "source": "日経BP メガソーラービジネス",
-      "category": "finance"
-    },
-    {
-      "title": "釧路湿原のメガソーラー、環境に配慮した工法採用 環境省が「自然共生」認定",
-      "summary": "釧路湿原のメガソーラー、環境に配慮した工法採用 環境省が「自然共生」認定&nbsp;&nbsp;北海道新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QU1pQXzItV3V3Vlg4N25xa3hSME1IeFhMSnozVWFhRUdhRFRBa0g3RG5zbEx0enE0dHdjNWRjaGJjQlpTS2ZXTV9HaHZnQjJFcDdoTF9JckJEdw?oc=5",
-      "date": "2026-11-18",
-      "source": "北海道新聞デジタル",
-      "category": "policy"
     }
   ]
 }
