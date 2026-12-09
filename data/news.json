@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-10 04:57 JST",
+  "updated_at": "2026-12-10 08:56 JST",
   "total_count": 120,
   "items": [
+    {
+      "title": "太陽電池廃棄物のリサイクル法　まずはリサイクルの「検討」を義務付けへ",
+      "summary": "2026年に成立した、いわゆる「太陽電池廃棄物のリサイクル法」。同法の施行に向けた制度詳細を担う検討会の第2・3回会合では、太陽電池廃棄物再資源化等事業の認定要件や、事業用太陽電池廃棄者の判断基準などに関する事務局案が示された。",
+      "link": "https://www.itmedia.co.jp/smartjapan/articles/2612/10/news042.html",
+      "date": "2026-12-10",
+      "source": "スマートジャパン",
+      "category": "industry"
+    },
+    {
+      "title": "太陽光パネルの純正コネクターでも不具合が増加（メガソーラー・トラブルシューティング）",
+      "summary": "このシリーズでは、エネテク（愛知県小牧市）が、太陽光発電所の点検やO&M（運用・保守）サービスを担う中で対応してきたトラブル事例を取り上げている。同社は、2007年に創業した電気設備工事会社で、太陽光発電の施工も多く担当している。 　前回（第208回）の本コラムでは、純正でない大量のコネクターから不具合の兆候が見られた",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/feature/00002/00225/?ST=msb",
+      "date": "2026-12-10",
+      "source": "日経BP メガソーラービジネス",
+      "category": "om_tech"
+    },
     {
       "title": "鹿児島の蓄電池火災は何を変えたのか――安全基準と事故報告制度の見直しを読み解くウェビナーを開催",
       "summary": "鹿児島の蓄電池火災は何を変えたのか――安全基準と事故報告制度の見直しを読み解くウェビナーを開催&nbsp;&nbsp;ニコニコニュース",
@@ -75,22 +91,6 @@
       "category": "market"
     },
     {
-      "title": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換を支援",
-      "summary": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換を支援&nbsp;&nbsp;Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CNmxXSjRGTnFiNzBOenZUakJQOTJYUkk2S2ZoZ3J0TnJpOXNNU0NGWW54Yi1neHluZjc1MExFWEV6cmpXT1Zz?oc=5",
-      "date": "2026-12-09",
-      "source": "Dellows News",
-      "category": "policy"
-    },
-    {
-      "title": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換で業務提携",
-      "summary": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換で業務提携&nbsp;&nbsp;Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ISGlTem16dkZ0dmVhYXBVZ0xkVHhRYzRHb1hNVVBGeEZuN3FoVThaa3FzY0JBVTlBX3NoTlZSU3YzQ3luMUZV?oc=5",
-      "date": "2026-12-09",
-      "source": "Dellows News",
-      "category": "policy"
-    },
-    {
       "title": "ドローンデータの急増が促す、大規模太陽光発電における分析導入の動き",
       "summary": "ドローンデータの急増が促す、大規模太陽光発電における分析導入の動き&nbsp;&nbsp;IndexBox",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJWWWk1WlpObEdldFpCZ2hfTnZ0enBLLXlHYUFIOGZ6NjY4dGItV0lVNlF3ZG1jRkdRSVJ1d1VtTXI0bEpJZkswZzdxV0dKM251QnNQZXlpSEYtb094VF9ZYkR4V1I2cmw5Q0dRYmhfY2UyZjNUUFczUWFiZ0g2dkJYUXNUX1NvWmhSYmg2clZ3U2J0aU9FR01Zaw?oc=5",
@@ -105,6 +105,30 @@
       "date": "2026-12-09",
       "source": "BigGo ファイナンス",
       "category": "finance"
+    },
+    {
+      "title": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換を支援",
+      "summary": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換を支援&nbsp;&nbsp;Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CNmxXSjRGTnFiNzBOenZUakJQOTJYUkk2S2ZoZ3J0TnJpOXNNU0NGWW54Yi1neHluZjc1MExFWEV6cmpXT1Zz?oc=5",
+      "date": "2026-12-09",
+      "source": "Dellows News",
+      "category": "policy"
+    },
+    {
+      "title": "グッド・エナジー、中古太陽光発電所の累計買取700件を突破",
+      "summary": "グッド・エナジー、中古太陽光発電所の累計買取700件を突破&nbsp;&nbsp;Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qeWtUVloxMXlwdjVlQ3JlWTBIdzFrMjYtRDUxczFDQUZCWEM0bUpuQkg5eldDcDVJNUlpeEhRdTYwNzlUa2U4?oc=5",
+      "date": "2026-12-09",
+      "source": "Dellows News",
+      "category": "finance"
+    },
+    {
+      "title": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換で業務提携",
+      "summary": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換で業務提携&nbsp;&nbsp;Dellows News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ISGlTem16dkZ0dmVhYXBVZ0xkVHhRYzRHb1hNVVBGeEZuN3FoVThaa3FzY0JBVTlBX3NoTlZSU3YzQ3luMUZV?oc=5",
+      "date": "2026-12-09",
+      "source": "Dellows News",
+      "category": "policy"
     },
     {
       "title": "事業用太陽光と住宅用の導入ペースが逆転　太陽光・風力発電の導入・コスト動向",
@@ -267,6 +291,14 @@
       "category": "policy"
     },
     {
+      "title": "系統用蓄電池には誰がどう関わっているのか――開発・EPC・運用・資金の業界構図を読み解くウェビナーを開催",
+      "summary": "系統用蓄電池には誰がどう関わっているのか――開発・EPC・運用・資金の業界構図を読み解くウェビナーを開催&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSG51Wm5HQnRLZWtZVnBzelJtMk5GU3NOSjJFRVcwcFZqWUVfY0ROWGxnbURDYXY4ZDVSNDF6OVQya2VHZThxRmtqYVZrRElLVFcwUjlUa1FBQlRCM0s1RHJHS3NsSnplRWc?oc=5",
+      "date": "2026-12-05",
+      "source": "PR TIMES",
+      "category": "market"
+    },
+    {
       "title": "27年度から「総合評価落札方式」に移行　政府機関による電力の環境配慮契約の最新状況",
       "summary": "「環境配慮契約法基本方針検討会・電力専門委員会」（令和8年度第2回）では、国などによる電気の環境配慮契約の実施状況などが報告された。",
       "link": "https://www.itmedia.co.jp/smartjapan/articles/2612/04/news050.html",
@@ -307,17 +339,17 @@
       "category": "policy"
     },
     {
-      "title": "敷地内に大量の廃棄物 二本松市のメガソーラー 工事を請け負った業者に福島県が行政指導（福島テレビ）",
-      "summary": "敷地内に大量の廃棄物 二本松市のメガソーラー 工事を請け負った業者に福島県が行政指導（福島テレビ）&nbsp;&nbsp;Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56MnRsU254Z2c3ck5mRWtHdmRNZFl3QXFUTDN4TGNnR1lqUDIzM3lXU1p5NThCZWtzbl9vRXVDZU9vYnNnTzRmZXdJWi1ZdXFVbnFzYlNuUXA3VjVCQ0VpSXVWd2ExWG9qYmxnSmsyT2RZcmhqOFhEbDlFNGt3b2M?oc=5",
+      "title": "二本松市のメガソーラーの敷地に廃棄物 県が業者に行政指導（ふくしまNEWS -KFBデジタル-）",
+      "summary": "二本松市のメガソーラーの敷地に廃棄物 県が業者に行政指導（ふくしまNEWS -KFBデジタル-）&nbsp;&nbsp;Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42NFVuR1hDdEw5cXRnOVRuamdOWEY0RnltaGJDUWkwZ2MxdnVHZFdvQ0N4eFFKUW9CWWk0YTdXOWR0VDRJNXNEQ196anFkbUdKRU5zM3lrRUtDSWVpTG0wMEtCM2w3ZUkyM1NSODdZSlM0TlBpVFU0dWlPUGRCZFU?oc=5",
       "date": "2026-12-04",
       "source": "Yahoo!ニュース",
       "category": "policy"
     },
     {
-      "title": "二本松市のメガソーラーの敷地に廃棄物 県が業者に行政指導（ふくしまNEWS -KFBデジタル-）",
-      "summary": "二本松市のメガソーラーの敷地に廃棄物 県が業者に行政指導（ふくしまNEWS -KFBデジタル-）&nbsp;&nbsp;Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42NFVuR1hDdEw5cXRnOVRuamdOWEY0RnltaGJDUWkwZ2MxdnVHZFdvQ0N4eFFKUW9CWWk0YTdXOWR0VDRJNXNEQ196anFkbUdKRU5zM3lrRUtDSWVpTG0wMEtCM2w3ZUkyM1NSODdZSlM0TlBpVFU0dWlPUGRCZFU?oc=5",
+      "title": "敷地内に大量の廃棄物 二本松市のメガソーラー 工事を請け負った業者に福島県が行政指導（福島テレビ）",
+      "summary": "敷地内に大量の廃棄物 二本松市のメガソーラー 工事を請け負った業者に福島県が行政指導（福島テレビ）&nbsp;&nbsp;Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56MnRsU254Z2c3ck5mRWtHdmRNZFl3QXFUTDN4TGNnR1lqUDIzM3lXU1p5NThCZWtzbl9vRXVDZU9vYnNnTzRmZXdJWi1ZdXFVbnFzYlNuUXA3VjVCQ0VpSXVWd2ExWG9qYmxnSmsyT2RZcmhqOFhEbDlFNGt3b2M?oc=5",
       "date": "2026-12-04",
       "source": "Yahoo!ニュース",
       "category": "policy"
@@ -467,17 +499,17 @@
       "category": "market"
     },
     {
-      "title": "米ラスベガスの巨大ホテル、メガソーラーの電力で運営（メガソーラー探訪）",
-      "summary": "カジノホテルが太陽光で運営　巨大なカジノホテルが林立する“眠らない町”米ネバダ州ラスベガス。きらびやかなイルミネーションが彩る大通りから、クルマでわずか30～40分も走ると、「ドライレイク」と呼ばれる、乾燥して湖底が露出した広大な砂漠地域が広がっている。　降雨はわずかで、草や低木が点々としているほか、地肌がむき出しにな",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/feature/00001/00218/?ST=msb",
+      "title": "COP31決裂が露呈した交渉枠組みの限界とささやかな成果（メガソーラービジネス）",
+      "summary": "史上最長の会期となるも、合意なく時間切れ　トルコ南西部のリゾート都市・アンタルヤで開催されていた第31回国連気候変動枠組み条約締約国会議（COP31）が11月22日に閉幕した（図1）。　主要メディアで既報の通り、COP31では参加国間での交渉がまとまらず決裂に終わった。　個別の議論では採択された計画なども一部あるものの",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/feature/00007/00205/?ST=msb",
       "date": "2026-12-02",
       "source": "日経BP メガソーラービジネス",
       "category": "industry"
     },
     {
-      "title": "COP31決裂が露呈した交渉枠組みの限界とささやかな成果（メガソーラービジネス）",
-      "summary": "史上最長の会期となるも、合意なく時間切れ　トルコ南西部のリゾート都市・アンタルヤで開催されていた第31回国連気候変動枠組み条約締約国会議（COP31）が11月22日に閉幕した（図1）。　主要メディアで既報の通り、COP31では参加国間での交渉がまとまらず決裂に終わった。　個別の議論では採択された計画なども一部あるものの",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/feature/00007/00205/?ST=msb",
+      "title": "米ラスベガスの巨大ホテル、メガソーラーの電力で運営（メガソーラー探訪）",
+      "summary": "カジノホテルが太陽光で運営　巨大なカジノホテルが林立する“眠らない町”米ネバダ州ラスベガス。きらびやかなイルミネーションが彩る大通りから、クルマでわずか30～40分も走ると、「ドライレイク」と呼ばれる、乾燥して湖底が露出した広大な砂漠地域が広がっている。　降雨はわずかで、草や低木が点々としているほか、地肌がむき出しにな",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/feature/00001/00218/?ST=msb",
       "date": "2026-12-02",
       "source": "日経BP メガソーラービジネス",
       "category": "industry"
@@ -521,6 +553,14 @@
       "date": "2026-12-02",
       "source": "MRI 三菱総合研究所",
       "category": "policy"
+    },
+    {
+      "title": "Fit FounderとSEALSが再生可能エネルギー領域で業務提携",
+      "summary": "Fit FounderとSEALSが再生可能エネルギー領域で業務提携&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iazU3ZDhzeUJWbDNhdVlhSXJocWlLNW5fYWl0S3duUHF2eng0OEJsSUlUbmVrS2ZkbVRXclJpemNYTlR0MXVtMGlRbFd4aEZfbVY4Y044XzI2c0w1U3hxWm9LOGl2em83ZWc?oc=5",
+      "date": "2026-12-02",
+      "source": "PR TIMES",
+      "category": "market"
     },
     {
       "title": "トタルエナジーズ、独破綻エナパークの太陽光資産取得で合意、最大10GWを追加",
@@ -689,14 +729,6 @@
       "date": "2026-11-30",
       "source": "日経BP メガソーラービジネス",
       "category": "industry"
-    },
-    {
-      "title": "SBI損保との協業により、低圧太陽光発電所向け「ケーブル盗難補償」の提供を開始",
-      "summary": "SBI損保との協業により、低圧太陽光発電所向け「ケーブル盗難補償」の提供を開始&nbsp;&nbsp;ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02MmdJYlotTWstd2FZM0EzdzNsMndpVV9UaHdrZ2hGNEs1dUdoblB6US02ak5yZUFHWDEtbUU0YTdTdlVqZXlUOXZoRkcwSmdNM0dpeXZWbUNWTFk4Q2xkOXhCWVdrV0tETUdEck5EQXpLYlFPaFE?oc=5",
-      "date": "2026-11-30",
-      "source": "ニコニコニュース",
-      "category": "om_tech"
     },
     {
       "title": "エレビスタ、NTTアノードエナジー、ジャックス、が「太陽光発電所リパワープラットフォームサービス“リパワぷらす”※1」の本格提供を開始",
@@ -908,19 +940,11 @@
     },
     {
       "title": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開",
-      "summary": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開&nbsp;&nbsp;産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaTl9qckI5OWpjY29iak4xZDY1bERPVTFfOGdpVWVkanRsdk9SaUJjS00xMm54Tk9OYVRTWGdYemt1cGhqTk5jaWYtZlNZQUhUd052Q3RZX3MydHZoc0ZGakY0NkZXV0xRQnRHSDN1NjZKaUtQWVVCcGI5QQ?oc=5",
+      "summary": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開&nbsp;&nbsp;Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBalJUcktmcndfMVNiOVhUSmJwTmNYaW1xNEZkY1F0bV8xRFM5Y1NBc21rODEwZkt4bFZhN050Z2Y4RWFlQ3NGUFQ4Qng1VFBHQ0tpdlZ5LVdYbDc5NlU5NW41Vy1TcUlmNTd4YkZHaGRzUQ?oc=5",
       "date": "2026-11-25",
-      "source": "産経ニュース",
+      "source": "Infoseek",
       "category": "om_tech"
-    },
-    {
-      "title": "中古太陽光発電所の買取契約90件を分析、地上権・賃借権は27.8％【2026年4〜9月台帳分】",
-      "summary": "中古太陽光発電所の買取契約90件を分析、地上権・賃借権は27.8％【2026年4〜9月台帳分】&nbsp;&nbsp;PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wckhnRXN5UTZ4MExTYUkxUFd0N2JjeFhTVnpLa1lCWnExYUVtUUM3OUVtb1YyNG9uRVd5cm9xNFJha0Q4ajZQNHFPV2w0RzRhMHFTb2ZuN29vQS1RbjV1d19zdXhtNXE2cWc?oc=5",
-      "date": "2026-11-25",
-      "source": "PR TIMES",
-      "category": "finance"
     },
     {
       "title": "那覇空港旅客ターミナルビルでペロブスカイト太陽電池の実装を検証（ニュース）",
@@ -937,30 +961,6 @@
       "date": "2026-11-24",
       "source": "日経BP メガソーラービジネス",
       "category": "industry"
-    },
-    {
-      "title": "大阪ガス子会社など3社、石狩データセンター第1号に出資（ニュース）",
-      "summary": "大阪ガス都市開発（大阪市）、ダイビル（大阪市）、サンケイビル（東京都千代田区）の3社は、北海道石狩市において100％再生可能エネルギーで運営されるデータセンター事業「石狩再エネデータセンター第1号」に出資する。11月19日に発表した。　同事業の特別目的会社（SPC）である合同会社石狩再エネデータセンター第1号によるエク",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06230/?ST=msb",
-      "date": "2026-11-24",
-      "source": "日経BP メガソーラービジネス",
-      "category": "finance"
-    },
-    {
-      "title": "Sigenergyが蓄電所の全領域に対応人気のモジュール型に加え、特高向けコンテナ型をリリース",
-      "summary": "高圧・低圧の系統用蓄電所で採用を広げてきたSigenergy（シグエナジー）が、特高領域へ本格進出する。2027年春には、20フィートコンテナに6.26MWhを搭載した大容量蓄電システムを日本市場に投入。系統用蓄電所の全領域をカバーする。 The post Sigenergyが蓄電所の全領域に対応人気のモジュール型に加",
-      "link": "https://solarjournal.jp/product/68412/",
-      "date": "2026-11-24",
-      "source": "SOLAR JOURNAL",
-      "category": "om_tech"
-    },
-    {
-      "title": "竹中グループ×東京電力エナジーパートナーオフサイトフィジカルコーポレートPPA締結",
-      "summary": "竹中グループ×東京電力エナジーパートナーオフサイトフィジカルコーポレートPPA締結&nbsp;&nbsp;竹中工務店",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSGxmakZtTWhPcXRjZUlBMmlaM2p2c1RDVDVmeEhjZzNsTlR3LVNlTzR4RUFrUlBUcV9mMmprbmVZT2UxNlEwQjRDbVNUTzJXSTQ0LTZ3?oc=5",
-      "date": "2026-11-24",
-      "source": "竹中工務店",
-      "category": "market"
     }
   ]
 }
