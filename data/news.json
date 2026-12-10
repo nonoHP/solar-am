@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 08:56 JST",
+  "updated_at": "2026-12-10 20:25 JST",
   "total_count": 120,
   "items": [
     {
@@ -11,12 +11,84 @@
       "category": "industry"
     },
     {
+      "title": "需給調整市場の蓄電池枠、東京81％・中部96％が埋まる（ニュース）",
+      "summary": "サイエンスエックス（東京都中央区）は、蓄電所の需給調整市場のうち、蓄電池の多くが申し込む「蓄電池向けの枠」が、管区ごとにどれだけ埋まっているかを算出した。それによると、枠が埋まっていた時間の割合は東京が81％、中部が96％に達したのに対し、関西と中国は0％だった。12月8日に発表した。　電力需給調整力取引所（EPRX）",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06276/?ST=msb",
+      "date": "2026-12-10",
+      "source": "日経BP メガソーラービジネス",
+      "category": "market"
+    },
+    {
+      "title": "沢井製薬、開発センターにオフサイトPPA導入へ（ニュース）",
+      "summary": "沢井製薬と丸紅新電力（東京都千代田区）は12月4日、大阪府吹田市の沢井製薬開発センターに太陽光発電由来の再生可能エネルギー電力を供給数するオフサイト型PPA（電力購入契約）を締結したと発表した。2027年5月から再エネ電力の供給を開始する予定。　同PPAは、三井住友銀行のコーディネートを通じて、滋賀県彦根市の太陽光発電",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06275/?ST=msb",
+      "date": "2026-12-10",
+      "source": "日経BP メガソーラービジネス",
+      "category": "market"
+    },
+    {
+      "title": "福島県内に低圧蓄電所100カ所を開発、Tensor Energyなど4社（ニュース）",
+      "summary": "Tensor Energy（福岡市）、Univers（東京都千代田区）、novis（京都府宇治市）、ふくしまエナジー（福島県郡山市）の4社は、福島県内に低圧蓄電所100カ所を共同開発する。12月8日、第1号となる蓄電所が12月1日に受電開始したと発表した。　今回の協業では、novisが蓄電池などの機器を調達・供給し、ふ",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06274/?ST=msb",
+      "date": "2026-12-10",
+      "source": "日経BP メガソーラービジネス",
+      "category": "industry"
+    },
+    {
       "title": "太陽光パネルの純正コネクターでも不具合が増加（メガソーラー・トラブルシューティング）",
       "summary": "このシリーズでは、エネテク（愛知県小牧市）が、太陽光発電所の点検やO&M（運用・保守）サービスを担う中で対応してきたトラブル事例を取り上げている。同社は、2007年に創業した電気設備工事会社で、太陽光発電の施工も多く担当している。 　前回（第208回）の本コラムでは、純正でない大量のコネクターから不具合の兆候が見られた",
       "link": "https://project.nikkeibp.co.jp/ms/atcl/19/feature/00002/00225/?ST=msb",
       "date": "2026-12-10",
       "source": "日経BP メガソーラービジネス",
       "category": "om_tech"
+    },
+    {
+      "title": "【12/16より開催】省エネ・再エネ・エネマネの導入ノウハウをENEXで”より”深める！クール・ネット東京 ENEX2027にて特別講演・ブース出展決定！",
+      "summary": "脱炭素化は今や企業の必須課題。そして、課題解決の鍵を握るのは助成金とその使い方。会社の脱炭素計画を進めたいのに「自社に合う制度がわからない」とお悩みではありませんか？その疑問を直接解決できるイベントを紹介！エネマネセミナー参加者の方も、ぜひお越しください！ The post 【12/16より開催】省エネ・再エネ・エネマ",
+      "link": "https://solarjournal.jp/event/68765/",
+      "date": "2026-12-10",
+      "source": "SOLAR JOURNAL",
+      "category": "industry"
+    },
+    {
+      "title": "釧路町メガソーラー一部区域 環境省 「自然共生サイト」に認定",
+      "summary": "釧路町メガソーラー一部区域 環境省 「自然共生サイト」に認定&nbsp;&nbsp;NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGVTVxZDdzYXFRQzBwWl9Manl6djJ6aHpja1lobGp4cWZuU1BxX2hpbE1XQkZhQmZGUnkzclplZlU4SW9jRXNiWFdjYk1kSTFOeUhXT1FKazVydlY2bFVv?oc=5",
+      "date": "2026-12-10",
+      "source": "NHKニュース",
+      "category": "policy"
+    },
+    {
+      "title": "太陽光発電条例制定へ　坂出市議会一般質問　適正な設置や管理｜四国新聞WEB朝刊",
+      "summary": "太陽光発電条例制定へ　坂出市議会一般質問　適正な設置や管理｜四国新聞WEB朝刊&nbsp;&nbsp;四国新聞",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRVpHVm4wVUoydzRKdV9YU0xJV1pqdTVreHNsZk1LZUtzOEpjZEJtVnBNSjNRdV95SGRBemFZNHBoV3FFbGlkLVVtVGlKMFJhSUVXMTdnOFVqUE95VTlMZXNYWDJFWVo5ZTBITkMzOURzRFg2cEdV0gF8QVVfeXFMT0VVX0Uwa2hBM3dTRm44T0pTZkxQMDVYV2NBRXRVU3k1b1FhUWFtYnNVT1oySXVtc3gxVFVYU0RuYzFKczdXd296Z1ZDU3dKOUFJU0tXV2RBb2h2S3lYX3ljbUx4NkhDRTAyWXJBWnRjQ0Y1d1Bka3U4dkhBNg?oc=5",
+      "date": "2026-12-10",
+      "source": "四国新聞",
+      "category": "policy"
+    },
+    {
+      "title": "工場向け屋上太陽光発電に関する新規制：投資家が知っておくべき8つの承認手順。",
+      "summary": "工場向け屋上太陽光発電に関する新規制：投資家が知っておくべき8つの承認手順。&nbsp;&nbsp;Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGFmbnFKaThnMnFXMHdRZ2dtZEVLVjd5Z2JRTml4X050a3QxWmFyUW9qa1BWaXk3OFBFYThJX2dva003LWVqZWtOdEhObjhYTFlTRC1vYXR1NkZzV29pQnhVai1PVmlZRWxjVTZZY2ZkckdiODZ4RVB1UVZXcjlhWHlXR0s0Mi1uNUt0Wi1OTjJxWm9fMGRfbWpabVl6MkRYWC1KSjNkTVFiaWM?oc=5",
+      "date": "2026-12-10",
+      "source": "Vietnam.vn",
+      "category": "policy"
+    },
+    {
+      "title": "FIT太陽光発電事業者の収益機会の拡大を支援する「Enebee FIP（エネビー フィップ）」を開始します －キューデングループ一体で、FITからFIPへの転換と蓄電池設置・活用をサポート－",
+      "summary": "FIT太陽光発電事業者の収益機会の拡大を支援する「Enebee FIP（エネビー フィップ）」を開始します －キューデングループ一体で、FITからFIPへの転換と蓄電池設置・活用をサポート－&nbsp;&nbsp;九州電力",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13VHVhMm1nSVpjQTg3alo3ejJvQVp5Qm5HSGhTS3dHVExjQ0V6SVBfbjZKOXVxMzRMMHRWWXBTQWxZcUlKb3BrV2ZqTWp2V0lzaTJQRURYeDhGR0hYUFI4?oc=5",
+      "date": "2026-12-10",
+      "source": "九州電力",
+      "category": "policy"
+    },
+    {
+      "title": "南風原ダム水上太陽光発電所の開発および沖縄電力株式会社とのオフサイト PPA 契約締結に関するお知らせ",
+      "summary": "南風原ダム水上太陽光発電所の開発および沖縄電力株式会社とのオフサイト PPA 契約締結に関するお知らせ&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVkhXbndJWW1LWWFYcXFzM0FleDE0dHFqM21TR1RPSjBHVGQ4b0o0VGp2em5HakNqSTktY01WZHMwN0c5R2dqT05pRmpjVnN0QnFaUkpnMy1uT1FMQ29mVTJHUVRfTjFzYUE?oc=5",
+      "date": "2026-12-10",
+      "source": "PR TIMES",
+      "category": "market"
     },
     {
       "title": "鹿児島の蓄電池火災は何を変えたのか――安全基準と事故報告制度の見直しを読み解くウェビナーを開催",
@@ -43,20 +115,12 @@
       "category": "market"
     },
     {
-      "title": "急増するデータセンター需要　再エネ導入の現状と意外な壁とは",
-      "summary": "生成AIの普及でデータセンター（DC）の新設が相次ぐ一方、膨大な電力をどう確保するかが課題となっている。脱炭素と安定供給を両立するには再生可能エネルギーの導入が不可欠だが、意外な壁が立ちはだかっている。DCの業界団体である日本データセンター協会への取材から、AI時代を支える電源の現状と課題を探る。 The post 急",
+      "title": "【需要家のリアル】急増するデータセンター需要　再エネ導入の現状と意外な壁とは",
+      "summary": "生成AIの普及でデータセンター（DC）の新設が相次ぐ一方、膨大な電力をどう確保するかが課題となっている。脱炭素と安定供給を両立するには再生可能エネルギーの導入が不可欠だが、意外な壁が立ちはだかっている。DCの業界団体である日本データセンター協会への取材から、AI時代を支える電源の現状と課題を探る。 The post 【",
       "link": "https://solarjournal.jp/news/68700/",
       "date": "2026-12-09",
       "source": "SOLAR JOURNAL",
       "category": "industry"
-    },
-    {
-      "title": "FIT太陽光発電事業者の収益機会の拡大を支援する「Enebee FIP（エネビー フィップ）」を開始します －キューデングループ一体で、FITからFIPへの転換と蓄電池設置・活用をサポート－",
-      "summary": "FIT太陽光発電事業者の収益機会の拡大を支援する「Enebee FIP（エネビー フィップ）」を開始します －キューデングループ一体で、FITからFIPへの転換と蓄電池設置・活用をサポート－&nbsp;&nbsp;九州電力",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13VHVhMm1nSVpjQTg3alo3ejJvQVp5Qm5HSGhTS3dHVExjQ0V6SVBfbjZKOXVxMzRMMHRWWXBTQWxZcUlKb3BrV2ZqTWp2V0lzaTJQRURYeDhGR0hYUFI4?oc=5",
-      "date": "2026-12-09",
-      "source": "九州電力",
-      "category": "policy"
     },
     {
       "title": "クリーンエナジーコネクト、ENEX2027で「低圧・分散型太陽光の優位性について」講演",
@@ -64,6 +128,14 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVlY3eWRxNl9ZSGpfMzZWLVdUZ0g1NWk4WDkyLVlYYl9aVGZvaXhUQnFidTZYclBkUy1zZ0VqdVpIcjVuTElXTXc0RlRhQXU4LUFuaVZTTF9WY2M?oc=5",
       "date": "2026-12-09",
       "source": "共同通信PRワイヤー",
+      "category": "market"
+    },
+    {
+      "title": "Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携",
+      "summary": "Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携&nbsp;&nbsp;ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jSmdxR3JwamFiMzFfbGVGNXpYTFlMYWtmT1RvUmdVRENJNmNxdkwxVGdHZGZGeDZ3TmhWQ01oT3FBZFhZLWZTczJEamlINGNsUUk0NjRlRlg3dUhOcDhwOWlFSzlxQ21TclctdV9TNm1aWlRtNk0zU3RLNA?oc=5",
+      "date": "2026-12-09",
+      "source": "ニコニコニュース",
       "category": "market"
     },
     {
@@ -75,22 +147,6 @@
       "category": "policy"
     },
     {
-      "title": "Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携",
-      "summary": "Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携&nbsp;&nbsp;ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jSmdxR3JwamFiMzFfbGVGNXpYTFlMYWtmT1RvUmdVRENJNmNxdkwxVGdHZGZGeDZ3TmhWQ01oT3FBZFhZLWZTczJEamlINGNsUUk0NjRlRlg3dUhOcDhwOWlFSzlxQ21TclctdV9TNm1aWlRtNk0zU3RLNA?oc=5",
-      "date": "2026-12-09",
-      "source": "ニコニコニュース",
-      "category": "market"
-    },
-    {
-      "title": "グッド・エナジー、中古太陽光発電所の累計買取件数が700件を突破",
-      "summary": "グッド・エナジー、中古太陽光発電所の累計買取件数が700件を突破&nbsp;&nbsp;ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5weUhram1DVDVRV1M0LVhiclJERERZQU5PbS1BQ2FTcWJjTWt4aVdqdjh4a0JISDluN1c5ZnJBck9hb2xWd1p6YzZVWmVPc0xSWXZuX2VtbjM3Wi16cVJxbi1YZExlTnl6YVFwcEM0MGJoQ1hONWs1N1lHSQ?oc=5",
-      "date": "2026-12-09",
-      "source": "ニコニコニュース",
-      "category": "market"
-    },
-    {
       "title": "ドローンデータの急増が促す、大規模太陽光発電における分析導入の動き",
       "summary": "ドローンデータの急増が促す、大規模太陽光発電における分析導入の動き&nbsp;&nbsp;IndexBox",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJWWWk1WlpObEdldFpCZ2hfTnZ0enBLLXlHYUFIOGZ6NjY4dGItV0lVNlF3ZG1jRkdRSVJ1d1VtTXI0bEpJZkswZzdxV0dKM251QnNQZXlpSEYtb094VF9ZYkR4V1I2cmw5Q0dRYmhfY2UyZjNUUFczUWFiZ0g2dkJYUXNUX1NvWmhSYmg2clZ3U2J0aU9FR01Zaw?oc=5",
@@ -99,36 +155,12 @@
       "category": "om_tech"
     },
     {
-      "title": "クラフティア、地熱発電に参入 熊本のふるさと熱電に出資",
-      "summary": "クラフティア、地熱発電に参入 熊本のふるさと熱電に出資&nbsp;&nbsp;BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1INFZ1b1Y2S0dpZ3p2dWgyX3RodXpmN0ZqY01mNUJidE9hTl96d3JzalZsODRIbEcxOFB6NWZod0xKYk9JbUdPV0h6YWlnUW51TE5YVDlSVnMtVWlnZ256eVQtSEVnTjZhZVZUWWRzdms4a0ZZ?oc=5",
+      "title": "グッド・エナジー、中古太陽光発電所の累計買取件数が700件を突破",
+      "summary": "グッド・エナジー、中古太陽光発電所の累計買取件数が700件を突破&nbsp;&nbsp;ニコニコニュース",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zSzhOWEx0UDNucnZkc0UxMHJlaFd0Uk5oQzlPZjFFSW9HQnZxY0hSc0lPX2RuRnJHTWhQZjR5enlTX1Y4RXdCMDh3b25JRUp4ZG1aU1M3cndicmlUS0tBNjNNdFY5YlhIWUw1NlBPSQ?oc=5",
       "date": "2026-12-09",
-      "source": "BigGo ファイナンス",
+      "source": "ニコニコニュース",
       "category": "finance"
-    },
-    {
-      "title": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換を支援",
-      "summary": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換を支援&nbsp;&nbsp;Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CNmxXSjRGTnFiNzBOenZUakJQOTJYUkk2S2ZoZ3J0TnJpOXNNU0NGWW54Yi1neHluZjc1MExFWEV6cmpXT1Zz?oc=5",
-      "date": "2026-12-09",
-      "source": "Dellows News",
-      "category": "policy"
-    },
-    {
-      "title": "グッド・エナジー、中古太陽光発電所の累計買取700件を突破",
-      "summary": "グッド・エナジー、中古太陽光発電所の累計買取700件を突破&nbsp;&nbsp;Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qeWtUVloxMXlwdjVlQ3JlWTBIdzFrMjYtRDUxczFDQUZCWEM0bUpuQkg5eldDcDVJNUlpeEhRdTYwNzlUa2U4?oc=5",
-      "date": "2026-12-09",
-      "source": "Dellows News",
-      "category": "finance"
-    },
-    {
-      "title": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換で業務提携",
-      "summary": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換で業務提携&nbsp;&nbsp;Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ISGlTem16dkZ0dmVhYXBVZ0xkVHhRYzRHb1hNVVBGeEZuN3FoVThaa3FzY0JBVTlBX3NoTlZSU3YzQ3luMUZV?oc=5",
-      "date": "2026-12-09",
-      "source": "Dellows News",
-      "category": "policy"
     },
     {
       "title": "事業用太陽光と住宅用の導入ペースが逆転　太陽光・風力発電の導入・コスト動向",
@@ -153,14 +185,6 @@
       "date": "2026-12-08",
       "source": "日経BP メガソーラービジネス",
       "category": "finance"
-    },
-    {
-      "title": "東急建設／大分県臼杵市の太陽光発電所の事業方式をＦＩＰに転換",
-      "summary": "東急建設／大分県臼杵市の太陽光発電所の事業方式をＦＩＰに転換&nbsp;&nbsp;日刊建設工業新聞",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTd2dxTC1SWF9UYWxYckk4Rnp1N3RCdXc5QUJMTFNPN3h5WkNwTWh1TUtRSEt3UlJkb0prN1lkNFhNVXFHVm5J?oc=5",
-      "date": "2026-12-08",
-      "source": "日刊建設工業新聞",
-      "category": "market"
     },
     {
       "title": "Jパワー、ベトナムの太陽光発電事業者に出資参画 - ニュース - メガソーラービジネス plus",
@@ -241,6 +265,14 @@
       "date": "2026-12-07",
       "source": "PR TIMES",
       "category": "market"
+    },
+    {
+      "title": "中部電力とTEA ENERGY、茶畑活用の営農型太陽光を共同開発 - ニュース - メガソーラービジネス plus",
+      "summary": "中部電力とTEA ENERGY、茶畑活用の営農型太陽光を共同開発 - ニュース - メガソーラービジネス plus&nbsp;&nbsp;日経BP",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VY2VCM0M3aTVmZ2ozYlRfNlhFNjBpNGlxWlNjMWphaXFKblZJZTliUVVyVGlhUTRfQkp3YVJiU2JHQm1OYnE1azU4WkFiQ1R5aHNiX3VOLWhJcHk3VmYwYzRwbEJYZ043UVU5V3JVSjROdUli?oc=5",
+      "date": "2026-12-07",
+      "source": "日経BP",
+      "category": "finance"
     },
     {
       "title": "【牛久市・茨城県議選2026】牛久の森と水、守られていますか？無秩序なメガソーラー規制｜水梨のぶあき",
@@ -364,10 +396,10 @@
     },
     {
       "title": "沢井製薬と丸紅新電力、沢井製薬開発センターでオフサイトPPAによる再生可能エネルギー電力調達に関する契約を締結",
-      "summary": "沢井製薬と丸紅新電力、沢井製薬開発センターでオフサイトPPAによる再生可能エネルギー電力調達に関する契約を締結&nbsp;&nbsp;Digital PR Platform",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1lTjBYcVhHYldncnh4MHhLUnlDWVYwVlg3dnN6TE5DTm1LajVPV215OUk2VGxEczFKWnN1bnZ1UTN0amc?oc=5",
+      "summary": "沢井製薬と丸紅新電力、沢井製薬開発センターでオフサイトPPAによる再生可能エネルギー電力調達に関する契約を締結&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zS0lqcTBuaExScGlkRkkxekdLYm5OSHVxY0xweEhKVkVrZ3NjSlVFc0x6SDJBTk1Tci1SQWFsTlB4aTdnQ00yVVBkWnc1R05MOEx6OEJyMXNEM2lqeS1sRDZ1clFtSExNYnc?oc=5",
       "date": "2026-12-04",
-      "source": "Digital PR Platform",
+      "source": "PR TIMES",
       "category": "market"
     },
     {
@@ -441,14 +473,6 @@
       "date": "2026-12-03",
       "source": "ELEMINIST",
       "category": "om_tech"
-    },
-    {
-      "title": "発火リスク低い系統用蓄電池に脚光 新出光が熊本・長洲町で採用 再エネ拡大の切り札に",
-      "summary": "発火リスク低い系統用蓄電池に脚光 新出光が熊本・長洲町で採用 再エネ拡大の切り札に&nbsp;&nbsp;西日本新聞me",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XOXJ2OXNkVzM0SjF2Vl9ndEdObWZtVzB1emcxZTg5U3I3WGJ5Z0FFeHVWT2JLVzN5ZnFEbzhCYnhtWUItc1h4Mi1QTC16TDA2VTNyVU1B?oc=5",
-      "date": "2026-12-03",
-      "source": "西日本新聞me",
-      "category": "market"
     },
     {
       "title": "小売電気事業者の「転売・売り入札」も上限付きで可能に　中長期市場の商品設計に具体案",
@@ -587,17 +611,17 @@
       "category": "market"
     },
     {
-      "title": "長谷工、品川区のマンションで発電型バルコニー手すりを採用（ニュース）",
-      "summary": "長谷工コーポレーション、大成建設、カネカの3社は、ガラス手すりと太陽光パネルを一体化し、マンション向けに最適化した建材一体型太陽光発電（BIPV）製品「発電型バルコニー手摺」を開発した。長谷工コーポレーションが開発するマンション「（仮称）品川区南大井1丁目計画」に採用される予定。11月26日に発表した。　大成建設とカネ",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06250/?ST=msb",
+      "title": "コスモエネルギー、小豆島のメガソーラーに蓄電池併設（ニュース）",
+      "summary": "コスモエネルギーホールディングスおよびグループ会社のコスモエネルギーソリューションズ（東京都中央区）は11月25日、コスモエネルギーソリューションズが運営する小豆島太陽光発電所（香川県小豆島町）の敷地内に蓄電池を併設すると発表した。　小豆島太陽光発電所は、太陽光パネル出力が2520kW、連系出力が1990kWのメガソー",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06248/?ST=msb",
       "date": "2026-12-01",
       "source": "日経BP メガソーラービジネス",
       "category": "industry"
     },
     {
-      "title": "コスモエネルギー、小豆島のメガソーラーに蓄電池併設（ニュース）",
-      "summary": "コスモエネルギーホールディングスおよびグループ会社のコスモエネルギーソリューションズ（東京都中央区）は11月25日、コスモエネルギーソリューションズが運営する小豆島太陽光発電所（香川県小豆島町）の敷地内に蓄電池を併設すると発表した。　小豆島太陽光発電所は、太陽光パネル出力が2520kW、連系出力が1990kWのメガソー",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06248/?ST=msb",
+      "title": "長谷工、品川区のマンションで発電型バルコニー手すりを採用（ニュース）",
+      "summary": "長谷工コーポレーション、大成建設、カネカの3社は、ガラス手すりと太陽光パネルを一体化し、マンション向けに最適化した建材一体型太陽光発電（BIPV）製品「発電型バルコニー手摺」を開発した。長谷工コーポレーションが開発するマンション「（仮称）品川区南大井1丁目計画」に採用される予定。11月26日に発表した。　大成建設とカネ",
+      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06250/?ST=msb",
       "date": "2026-12-01",
       "source": "日経BP メガソーラービジネス",
       "category": "industry"
@@ -689,6 +713,14 @@
       "date": "2026-12-01",
       "source": "PVeye",
       "category": "industry"
+    },
+    {
+      "title": "東急建設らと共同出資で系統用蓄電所ファンドを組成、蓄電所2カ所（合計出力4MW）で運用開始",
+      "summary": "東急建設らと共同出資で系統用蓄電所ファンドを組成、蓄電所2カ所（合計出力4MW）で運用開始&nbsp;&nbsp;PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vQXQwMmotUVVpSGNtNFJvYTdhXzBfLUZhOHg2SjNwTW5oRUNDQ0dHcm9RdTI3NzZiRjU0bDBpTVdUTGIwQTk2OWZsWnluY3lnZWZBTU5QNnFmNkM5dnd6WnR6S0R4dkttSGc?oc=5",
+      "date": "2026-12-01",
+      "source": "PR TIMES",
+      "category": "finance"
     },
     {
       "title": "太陽光で発電する「ガラス手すり」　マンション向けに",
@@ -929,38 +961,6 @@
       "date": "2026-11-25",
       "source": "兵庫県",
       "category": "policy"
-    },
-    {
-      "title": "奈良・平群町メガソーラー建設工事差し止め訴訟 今後を注視する",
-      "summary": "奈良・平群町メガソーラー建設工事差し止め訴訟 今後を注視する&nbsp;&nbsp;選挙ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyUUp3M2tZbW15SlJjdHVaU05xbHd1R3JCTndfTzZMWkRkUG42QVUwQmVuYXJodkNwYlA1dENVRE1PMkpnWGlnMGtEM2JXeFJhQlNOb21zUHdCYnBIck93?oc=5",
-      "date": "2026-11-25",
-      "source": "選挙ドットコム",
-      "category": "policy"
-    },
-    {
-      "title": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開",
-      "summary": "太陽光発電設備の定期点検・故障や盗難からの復旧・使用前自己確認を一つの窓口に。「太陽光あんしんナビ」を公開&nbsp;&nbsp;Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBalJUcktmcndfMVNiOVhUSmJwTmNYaW1xNEZkY1F0bV8xRFM5Y1NBc21rODEwZkt4bFZhN050Z2Y4RWFlQ3NGUFQ4Qng1VFBHQ0tpdlZ5LVdYbDc5NlU5NW41Vy1TcUlmNTd4YkZHaGRzUQ?oc=5",
-      "date": "2026-11-25",
-      "source": "Infoseek",
-      "category": "om_tech"
-    },
-    {
-      "title": "那覇空港旅客ターミナルビルでペロブスカイト太陽電池の実装を検証（ニュース）",
-      "summary": "那覇空港ビルディング（那覇市）、クラフティア沖縄支店（沖縄県豊見城市）、YKK AP（東京都千代田区）およびYKK AP沖縄（沖縄県うるま市）の4社は11月19日、那覇空港旅客ターミナルビルにおいて、ガラス型ペロブスカイト太陽電池を内窓に用いた建材一体型太陽光発電（BIPV）の実装検証を開始した。BIPV内窓の実装検証",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06232/?ST=msb",
-      "date": "2026-11-24",
-      "source": "日経BP メガソーラービジネス",
-      "category": "industry"
-    },
-    {
-      "title": "日東工業、自家消費太陽光の余剰電力を活用しグリーン水素製造・利用（ニュース）",
-      "summary": "日東工業は、愛知県瀬戸市にある瀬戸工場において、既設の自家消費型太陽光発電設備の余剰電力を活用してグリーン水素の製造から貯蔵、燃料電池による発電までを行う自立・分散型エネルギーシステムを構築する。11月18日に発表した（図1）。　同工場には、工場屋根上に自家消費型太陽光発電設備を設置し、余剰電力をEVリユース蓄電池シス",
-      "link": "https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/06231/?ST=msb",
-      "date": "2026-11-24",
-      "source": "日経BP メガソーラービジネス",
-      "category": "industry"
     }
   ]
 }
